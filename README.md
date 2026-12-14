@@ -10,6 +10,7 @@ Live at <https://blog.zhengchentao.win/>.
 
 - `content/posts/`: posts
 - `content/about/`: about page
+- `content/search/`: search page and JSON index of published posts
 - `assets/`: custom styles and images
 - `themes/stack/`: theme submodule
 

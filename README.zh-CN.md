@@ -10,6 +10,7 @@
 
 - `content/posts/`：文章
 - `content/about/`：关于页
+- `content/search/`：站内搜索页和已发布文章的 JSON 索引
 - `assets/`：自定义样式和图片
 - `themes/stack/`：主题 submodule
 
