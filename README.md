@@ -13,6 +13,8 @@ Live at <https://blog.zhengchentao.win/>.
 - `assets/`: custom styles and images
 - `themes/stack/`: theme submodule
 
+Hugo interprets a post date written as `YYYY-MM-DD` as midnight in `Asia/Shanghai`. It skips future posts, so rebuild and deploy once their publication date arrives.
+
 ## Notes
 
 This is a personal blog repository, mainly used to sync post sources and site configuration. The live site is the canonical published version.

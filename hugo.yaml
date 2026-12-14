@@ -3,6 +3,7 @@ title: "陶政辰的笔记"
 theme: stack
 
 defaultContentLanguage: zh
+timeZone: Asia/Shanghai
 hasCJKLanguage: true
 languageCode: zh-cn
 
