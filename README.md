@@ -16,6 +16,8 @@ Live at <https://blog.zhengchentao.win/>.
 
 Hugo interprets a post date written as `YYYY-MM-DD` as midnight in `Asia/Shanghai`. It skips future posts, so rebuild and deploy once their publication date arrives.
 
+Dollar amounts such as `$15–$20` display as plain text by default. For posts with equations, set `math: true` in the front matter to enable KaTeX. In those posts, wrap prices in backticks to keep them literal.
+
 ## Notes
 
 This is a personal blog repository, mainly used to sync post sources and site configuration. The live site is the canonical published version.
